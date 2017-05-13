@@ -1,4 +1,3 @@
-## Documentation
 ### Use Case
 DARMA is a media annotation program that collects continuous ratings on two dimensions while displaying audio and video files. It is designed to be highly user-friendly and easily customizable. DARMA enables researchers and study participants to provide moment-by-moment ratings of multimedia files using a joystick. The rating scale can be configured on a number of parameters including its labels, its numerical range, and its visual representation. Annotations can be displayed alongside the multimedia file and saved for easy import into statistical analysis software. DARMA provides a tool for researchers in affective computing, human-computer interaction, and the social sciences who need to capture the unfolding of subjective experience and observable behavior over time.
 
